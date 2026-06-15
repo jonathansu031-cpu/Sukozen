@@ -1,0 +1,13 @@
+# Fichiers locaux / outils
+.claude/
+.bash_logout
+
+# Système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Éditeurs
+.vscode/
+.idea/
+*.swp

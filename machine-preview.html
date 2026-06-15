@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aperçu machine illustrée — SUKOZEN</title>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root{
+      --orange:#E8983A; --green:#4E9B2E; --cream:#F7F3E8; --ink:#1d2419;
+    }
+    *{box-sizing:border-box;margin:0;padding:0;}
+    body{
+      font-family:'Nunito Sans',sans-serif;background:var(--cream);
+      min-height:100vh;display:grid;place-items:center;padding:40px;
+    }
+
+    /* ===== MACHINE ILLUSTRÉE ===== */
+    .vm{
+      width:360px;background:linear-gradient(160deg,#23231f,#101013);
+      border-radius:20px;padding:14px;display:flex;gap:10px;position:relative;
+      box-shadow:0 26px 50px rgba(0,0,0,.30);border:2px solid #2c2c28;overflow:hidden;
+    }
+    /* bandes diagonales bas */
+    .vm::after{
+      content:'';position:absolute;left:0;right:0;bottom:0;height:120px;z-index:0;
+      background:
+        linear-gradient(115deg,transparent 48%,var(--orange) 48%,var(--orange) 60%,transparent 60%),
+        linear-gradient(115deg,transparent 62%,var(--green) 62%,var(--green) 74%,transparent 74%);
+      opacity:.9;
+    }
+
+    /* ----- COLONNE GAUCHE : VITRINE ----- */
+    .vm-left{flex:1.7;display:flex;flex-direction:column;gap:8px;position:relative;z-index:1;}
+    .vm-glass{
+      background:linear-gradient(135deg,#fdfdfd,#eef0ee);border-radius:10px;
+      padding:9px 7px;display:flex;flex-direction:column;gap:7px;
+      border:3px solid #34342f;box-shadow:inset 0 0 14px rgba(0,0,0,.12);
+    }
+    .shelf{
+      display:flex;justify-content:space-between;gap:4px;
+      background:#fff;border-radius:4px;padding:6px 4px 8px;
+      box-shadow:inset 0 -4px 0 rgba(0,0,0,.07);
+    }
+    .item{width:16px;height:30px;border-radius:3px;box-shadow:0 1px 2px rgba(0,0,0,.2);}
+    .snack{height:22px;border-radius:4px;}
+    /* couleurs produits */
+    .c1{background:linear-gradient(#f0b429,#d97706);}
+    .c2{background:linear-gradient(#ef4444,#b91c1c);}
+    .c3{background:linear-gradient(#3b82f6,#1e40af);}
+    .c4{background:linear-gradient(#22c55e,#15803d);}
+    .c5{background:linear-gradient(#e5e7eb,#9ca3af);}
+    .c6{background:linear-gradient(#a855f7,#6d28d9);}
+
+    .vm-flap{
+      background:linear-gradient(#1c1c1a,#000);border-radius:8px;height:74px;
+      border:2px solid #34342f;position:relative;
+    }
+    .vm-flap::before{
+      content:'';position:absolute;top:8px;left:50%;transform:translateX(-50%);
+      width:55%;height:4px;border-radius:3px;background:#cfd3cf;
+    }
+
+    /* ----- COLONNE DROITE : PANNEAU ----- */
+    .vm-right{flex:1;display:flex;flex-direction:column;gap:9px;position:relative;z-index:1;padding-top:4px;}
+    .vm-logo{
+      font-family:'Baloo 2';font-weight:800;font-size:1.05rem;letter-spacing:.5px;text-align:center;
+    }
+    .vm-logo .o{color:var(--orange);} .vm-logo .g{color:var(--green);}
+    .vm-screen{
+      background:linear-gradient(160deg,#ffffff,#eaf3ff);border-radius:8px;
+      padding:8px 7px;border:2px solid #2c2c28;flex:1;
+    }
+    .scr-title{font-family:'Baloo 2';font-weight:800;font-size:.6rem;color:#0f3b66;line-height:1.05;margin-bottom:6px;}
+    .scr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;}
+    .scr-cell{background:#fff;border:1px solid #dbe6f5;border-radius:5px;height:30px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;}
+    .scr-dot{width:13px;height:13px;border-radius:50%;}
+    .scr-price{font-size:.42rem;font-weight:800;color:#0f3b66;}
+    .vm-pad{display:flex;gap:6px;align-items:center;}
+    .vm-card{width:34px;height:26px;border-radius:5px;background:linear-gradient(#f2c200,#d39e00);box-shadow:0 1px 3px rgba(0,0,0,.3);}
+    .vm-slot{flex:1;height:10px;border-radius:5px;background:#2c2c28;}
+    .vm-coin{
+      background:#000;border:2px solid #34342f;border-radius:6px;height:30px;
+      display:flex;align-items:center;justify-content:center;color:#888;font-size:.5rem;font-weight:700;
+    }
+
+    .cap{margin-top:22px;text-align:center;color:#555;font-size:.85rem;}
+  </style>
+</head>
+<body>
+  <div>
+    <div class="vm">
+      <!-- vitrine -->
+      <div class="vm-left">
+        <div class="vm-glass">
+          <div class="shelf"><span class="item snack c1"></span><span class="item snack c1"></span><span class="item snack c2"></span><span class="item snack c1"></span><span class="item snack c5"></span></div>
+          <div class="shelf"><span class="item c2"></span><span class="item c2"></span><span class="item c3"></span><span class="item c3"></span><span class="item c2"></span></div>
+          <div class="shelf"><span class="item c3"></span><span class="item c4"></span><span class="item c6"></span><span class="item c3"></span><span class="item c4"></span></div>
+          <div class="shelf"><span class="item c3"></span><span class="item c4"></span><span class="item c4"></span><span class="item c2"></span><span class="item c5"></span></div>
+          <div class="shelf"><span class="item c2"></span><span class="item c5"></span><span class="item c4"></span><span class="item c2"></span><span class="item c5"></span></div>
+        </div>
+        <div class="vm-flap"></div>
+      </div>
+      <!-- panneau -->
+      <div class="vm-right">
+        <div class="vm-logo"><span class="o">SUKO</span><span class="g">ZEN</span></div>
+        <div class="vm-screen">
+          <div class="scr-title">Goodness in<br>every bite</div>
+          <div class="scr-grid">
+            <div class="scr-cell"><span class="scr-dot c2"></span><span class="scr-price">1.50€</span></div>
+            <div class="scr-cell"><span class="scr-dot c3"></span><span class="scr-price">2.00€</span></div>
+            <div class="scr-cell"><span class="scr-dot c1"></span><span class="scr-price">1.80€</span></div>
+            <div class="scr-cell"><span class="scr-dot c4"></span><span class="scr-price">2.50€</span></div>
+            <div class="scr-cell"><span class="scr-dot c6"></span><span class="scr-price">3.00€</span></div>
+            <div class="scr-cell"><span class="scr-dot c5"></span><span class="scr-price">1.20€</span></div>
+          </div>
+        </div>
+        <div class="vm-pad">
+          <div class="vm-card"></div>
+          <div class="vm-slot"></div>
+        </div>
+        <div class="vm-coin">COIN RETURN</div>
+      </div>
+    </div>
+    <p class="cap">Aperçu — machine SUKOZEN en version illustrée (CSS)</p>
+  </div>
+</body>
+</html>

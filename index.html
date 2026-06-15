@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SUKOZEN — Distributeurs automatiques de produits asiatiques 24h/24</title>
+  <meta name="description" content="SUKOZEN : boutique automatisée ouverte 24h/24 de produits asiatiques en libre-service. Nems, samoussas, raviolis, nouilles, épicerie, snacks et boissons, sans vendeur, près de chez vous." />
+  <meta name="keywords" content="distributeur automatique asiatique, produits asiatiques, nems, samoussas, raviolis, épicerie asiatique, snacks asiatiques, boutique automatique, libre-service 24h/24, SUKOZEN" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#4E9B2E" />
+  <meta name="author" content="SUKOZEN" />
+  <link rel="canonical" href="https://sukozen.fr/" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:site_name" content="SUKOZEN" />
+  <meta property="og:url" content="https://sukozen.fr/" />
+  <meta property="og:title" content="SUKOZEN — Produits asiatiques en distributeur automatique 24h/24" />
+  <meta property="og:description" content="Nems, samoussas, raviolis, nouilles, épicerie, snacks et boissons asiatiques en libre-service, 24h/24, sans vendeur." />
+  <meta property="og:image" content="https://sukozen.fr/Image/machine.webp" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="SUKOZEN — Produits asiatiques en distributeur automatique 24h/24" />
+  <meta name="twitter:description" content="Nems, samoussas, raviolis, épicerie et boissons asiatiques en libre-service, 24h/24." />
+  <meta name="twitter:image" content="https://sukozen.fr/Image/machine.webp" />
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito+Sans:wght@400;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="preload" href="Image/machine.webp" as="image" type="image/webp" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- EmailJS API -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/index.min.js"></script>
+
+  <!-- Données structurées : Organisation + Site -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://sukozen.fr/#organization",
+        "name": "SUKOZEN",
+        "url": "https://sukozen.fr/",
+        "logo": "https://sukozen.fr/favicon.svg",
+        "description": "Réseau de distributeurs automatiques et boutiques automatisées de produits asiatiques, ouverts 24h/24.",
+        "email": "contact@sukozen.fr",
+        "areaServed": "FR"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://sukozen.fr/#website",
+        "url": "https://sukozen.fr/",
+        "name": "SUKOZEN",
+        "inLanguage": "fr-FR",
+        "publisher": { "@id": "https://sukozen.fr/#organization" }
+      },
+      {
+        "@type": "Store",
+        "name": "SUKOZEN — Boutique automatisée de produits asiatiques",
+        "image": "https://sukozen.fr/Image/machine.webp",
+        "url": "https://sukozen.fr/",
+        "telephone": "+33769646485",
+        "priceRange": "€",
+        "currenciesAccepted": "EUR",
+        "paymentAccepted": "Carte bancaire, sans contact, paiement mobile",
+        "openingHours": "Mo-Su 00:00-24:00",
+        "areaServed": "France",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1 avenue Tolosane",
+          "postalCode": "31520",
+          "addressLocality": "Ramonville-Saint-Agne",
+          "addressRegion": "Occitanie",
+          "addressCountry": "FR"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 43.5525487,
+          "longitude": 1.4690429
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a href="#accueil" class="skip-link">Aller au contenu principal</a>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="#accueil" class="logo">
+        <span class="logo-suko">SUKO</span><span class="logo-zen">ZEN</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#concept">Le concept</a>
+        <a href="#produits">Nos produits</a>
+        <a href="localisation.html">Où nous trouver</a>
+        <a href="franchise.html">Devenir franchisé</a>
+        <a href="#contact" class="nav-cta">Nous contacter</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="accueil">
+    <div class="hero-bg"></div>
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <span class="badge">🥢 Boutique automatisée • Ouverte 24h/24</span>
+        <h1>La saveur de l'Asie,<br><span class="hl">à toute heure.</span></h1>
+        <p class="lead">
+          SUKOZEN réinvente l'épicerie asiatique avec des distributeurs automatiques
+          nouvelle génération. Produits secs, surgelés, snacks et boissons —
+          nems, samoussas, raviolis, nouilles et bien plus, en libre-service.
+        </p>
+        <div class="hero-actions">
+          <a href="#produits" class="btn btn-primary">Découvrir nos produits</a>
+          <a href="#fonctionnement" class="btn btn-ghost">Comment ça marche ?</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>24/7</strong><span>Toujours ouvert</span></div>
+          <div><strong>100+</strong><span>Références</span></div>
+          <div><strong>0</strong><span>File d'attente</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <picture>
+          <source srcset="Image/machine.webp" type="image/webp">
+          <img src="Image/machine.png" alt="Distributeur automatique SUKOZEN de produits asiatiques" class="machine-photo" width="340" height="510" loading="eager" fetchpriority="high">
+        </picture>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BANDEAU DEFILANT ===== -->
+  <div class="marquee">
+    <div class="marquee-track">
+      <span>NEMS</span><span>•</span><span>SAMOUSSAS</span><span>•</span><span>RAVIOLIS</span><span>•</span><span>SURGELÉS</span><span>•</span>
+      <span>NOUILLES</span><span>•</span><span>ÉPICERIE</span><span>•</span><span>SNACKS</span><span>•</span><span>BUBBLE TEA</span><span>•</span>
+      <span>NEMS</span><span>•</span><span>SAMOUSSAS</span><span>•</span><span>RAVIOLIS</span><span>•</span><span>SURGELÉS</span><span>•</span>
+      <span>NOUILLES</span><span>•</span><span>ÉPICERIE</span><span>•</span><span>SNACKS</span><span>•</span><span>BUBBLE TEA</span><span>•</span>
+    </div>
+  </div>
+
+  <!-- ===== CONCEPT ===== -->
+  <section class="section" id="concept">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Le concept</span>
+        <h2>Un coin d'Asie automatisé, près de chez vous</h2>
+        <p>
+          SUKOZEN installe des <strong>distributeurs automatiques</strong> intelligents et des
+          mini-boutiques sans personnel, dédiés aux <strong>produits asiatiques</strong> :
+          nems, samoussas, raviolis, nouilles, épicerie, snacks et boissons. Une offre en
+          <strong>libre-service ouverte 24h/24</strong> : vous choisissez, vous payez, vous
+          récupérez en quelques secondes — sans file d'attente ni horaires.
+        </p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-ico">🏪</div>
+          <h3>Boutique autonome</h3>
+          <p>Des espaces automatisés ouverts en permanence : entreprises, gares, salles de sport, résidences, campus.</p>
+        </article>
+        <article class="card">
+          <div class="card-ico">🛒</div>
+          <h3>Une gamme variée</h3>
+          <p>Produits secs, surgelés, snacks et boissons : tout l'univers de l'épicerie asiatique en un même point.</p>
+        </article>
+        <article class="card">
+          <div class="card-ico">🌿</div>
+          <h3>Qualité & authenticité</h3>
+          <p>Des produits asiatiques sélectionnés avec soin et réapprovisionnés régulièrement.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUITS ===== -->
+  <section class="section section-alt" id="produits">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Nos produits</span>
+        <h2>Tout l'univers asiatique en libre-service</h2>
+        <p>Du produit sec au surgelé, en passant par les snacks et les boissons.</p>
+      </div>
+      <div class="products">
+        <article class="product">
+          <div class="product-img-wrap">
+            <picture>
+              <source srcset="Image/nems-asiatiques.webp" type="image/webp">
+              <img src="Image/nems-asiatiques.png" alt="Nems asiatiques croustillants SUKOZEN au poulet, crevette ou légumes" class="product-image" width="130" height="130" loading="lazy">
+            </picture>
+          </div>
+          <h3>Nems & beignets</h3>
+          <p>Poulet, crevette ou légumes. Croustillants à souhait.</p>
+          <span class="tag">Best-seller</span>
+        </article>
+        <article class="product">
+          <div class="product-img-wrap">
+            <picture>
+              <source srcset="Image/samoussas-asiatiques.webp" type="image/webp">
+              <img src="Image/samoussas-asiatiques.png" alt="Samoussas asiatiques au bœuf épicé, légumes ou fromage" class="product-image" width="130" height="130" loading="lazy">
+            </picture>
+          </div>
+          <h3>Samoussas</h3>
+          <p>Bœuf épicé, légumes ou fromage. Le snack parfait.</p>
+        </article>
+        <article class="product">
+          <div class="product-img-wrap">
+            <picture>
+              <source srcset="Image/raviolis-gyozas-surgeles.webp" type="image/webp">
+              <img src="Image/raviolis-gyozas-surgeles.png" alt="Raviolis vapeur, gyozas et dim sum surgelés asiatiques" class="product-image" width="130" height="130" loading="lazy">
+            </picture>
+          </div>
+          <h3>Raviolis & surgelés</h3>
+          <p>Gyozas, dim sum et produits surgelés à emporter.</p>
+        </article>
+        <article class="product">
+          <div class="product-img-wrap">
+            <picture>
+              <source srcset="Image/nouilles-ramen-asiatiques.webp" type="image/webp">
+              <img src="Image/nouilles-ramen-asiatiques.png" alt="Bol de nouilles ramen et plats asiatiques préparés" class="product-image" width="130" height="130" loading="lazy">
+            </picture>
+          </div>
+          <h3>Nouilles & plats</h3>
+          <p>Nouilles instantanées, ramen et plats préparés.</p>
+        </article>
+        <article class="product">
+          <div class="product-img-wrap">
+            <picture>
+              <source srcset="Image/epicerie-asiatique.webp" type="image/webp">
+              <img src="Image/epicerie-asiatique.png" alt="Produits d'épicerie asiatique secs et sauces" class="product-image" width="130" height="130" loading="lazy">
+            </picture>
+          </div>
+          <h3>Épicerie & sauces</h3>
+          <p>Produits secs, sauces et incontournables de l'épicerie.</p>
+        </article>
+        <article class="product">
+          <div class="product-img-wrap">
+            <picture>
+              <source srcset="Image/boissons-snacks-asiatiques.webp" type="image/webp">
+              <img src="Image/boissons-snacks-asiatiques.png" alt="Bubble tea, boissons et snacks asiatiques SUKOZEN" class="product-image" width="130" height="130" loading="lazy">
+            </picture>
+          </div>
+          <h3>Boissons & snacks</h3>
+          <p>Bubble tea, thés glacés, sodas asiatiques et desserts.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FONCTIONNEMENT ===== -->
+  <section class="section" id="fonctionnement">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Comment ça marche</span>
+        <h2>3 gestes, et c'est prêt</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>Choisissez</h3>
+          <p>Parcourez la sélection sur l'écran tactile et sélectionnez votre envie.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>Payez</h3>
+          <p>Carte, sans contact ou mobile. Paiement instantané et sécurisé.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>Récupérez</h3>
+          <p>La machine vous délivre votre produit en quelques secondes. C'est à vous !</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== AVANTAGES ===== -->
+  <section class="section section-dark" id="avantages">
+    <div class="container">
+      <div class="section-head light">
+        <span class="eyebrow">Pourquoi SUKOZEN</span>
+        <h2>Plus qu'un distributeur, une expérience</h2>
+      </div>
+      <div class="grid-4">
+        <div class="feature"><span>⏰</span><h3>24h/24, 7j/7</h3><p>Une faim de jour comme de nuit ? On est là.</p></div>
+        <div class="feature"><span>💳</span><h3>Paiement facile</h3><p>Sans contact, carte ou smartphone.</p></div>
+        <div class="feature"><span>♻️</span><h3>Zéro gaspillage</h3><p>Stocks suivis en temps réel.</p></div>
+        <div class="feature"><span>📍</span><h3>Près de vous</h3><p>Un réseau de points qui s'agrandit chaque mois.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA / FRANCHISE ===== -->
+  <section class="section cta-band">
+    <div class="container cta-inner">
+      <div>
+        <h2>Vous avez un emplacement ? Accueillez un point SUKOZEN.</h2>
+        <p>Entreprises, gestionnaires d'immeubles, salles de sport : offrez des produits asiatiques 24h/24 à vos visiteurs. Installation clé en main.</p>
+      </div>
+      <a href="franchise.html" class="btn btn-primary btn-lg">Devenir partenaire</a>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-text">
+        <span class="eyebrow">Contact</span>
+        <h2>Parlons de votre projet</h2>
+        <p>Une question, une demande de partenariat ou envie de proposer un emplacement ? Écrivez-nous, on vous répond vite.</p>
+        <ul class="contact-list">
+          <li>📧 <a href="mailto:contact@sukozen.fr">contact@sukozen.fr</a></li>
+          <li>📞 <a href="tel:07 69 64 64 85">07 69 64 64 85</a></li>
+          <li>📍 France — réseau en expansion</li>
+        </ul>
+      </div>
+      <form class="contact-form" onsubmit="return sukozenSubmit(event)">
+        <div class="field">
+          <label for="name">Nom</label>
+          <input id="name" type="text" required placeholder="Votre nom" />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" type="email" required placeholder="vous@email.com" />
+        </div>
+        <div class="field">
+          <label for="msg">Message</label>
+          <textarea id="msg" rows="4" required placeholder="Votre message…"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Envoyer le message</button>
+        <p class="form-note" id="formNote" hidden>Merci ! Votre message a bien été pris en compte. 🥢</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="section" id="faq">
+    <div class="container container-narrow">
+      <div class="section-head">
+        <span class="eyebrow">Questions fréquentes</span>
+        <h2>On répond à vos questions</h2>
+      </div>
+      <div class="faq">
+        <details class="faq-item">
+          <summary>Où trouver les points SUKOZEN près de chez moi ?</summary>
+          <p>SUKOZEN s'installe rapidement dans toute la France. Vous pouvez nous contacter pour connaître les emplacements disponibles dans votre zone. Nous augmentons notre réseau chaque mois !</p>
+        </details>
+        <details class="faq-item">
+          <summary>Quels produits trouve-t-on dans les machines ?</summary>
+          <p>Nos distributeurs proposent une large gamme de produits asiatiques : nems, samoussas, raviolis, nouilles, sauces, snacks, épicerie sèche, boissons et bien plus. Tout est soigneusement sélectionné et réapprovisionné régulièrement.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Les machines acceptent-elles tous les modes de paiement ?</summary>
+          <p>Oui ! Nos distributeurs acceptent les cartes bancaires (sans contact), les portefeuilles numériques et les espèces pour la plupart des modèles.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Comment sont garantis la fraîcheur et la qualité ?</summary>
+          <p>Nos machines sont équipées de systèmes de température contrôlée. Les produits sont réapprovisionnés régulièrement et les dates limites sont strictement respectées.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Puis-je proposer un emplacement pour une machine ?</summary>
+          <p>Absolument ! Nous cherchons toujours de nouveaux emplacements. Contactez-nous pour en discuter — nous étudions tous les projets.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NEWSLETTER ===== -->
+  <section class="section section-dark" id="newsletter">
+    <div class="container">
+      <div class="newsletter-inner">
+        <div class="newsletter-text">
+          <h2>Restez informé des nouveautés</h2>
+          <p>Inscrivez-vous à notre newsletter pour découvrir les nouveaux points SUKOZEN et les bons plans.</p>
+        </div>
+        <form class="newsletter-form" onsubmit="return sukozenNewsletter(event)">
+          <div class="form-group">
+            <input type="email" required placeholder="Votre email" id="nl-email" />
+            <button type="submit" class="btn btn-primary">S'inscrire</button>
+          </div>
+          <p class="form-note" id="nlNote" hidden>✅ Merci ! Vous recevrez nos actualités.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#accueil" class="logo" aria-label="SUKOZEN — Accueil">
+          <span class="logo-suko">SUKO</span><span class="logo-zen">ZEN</span>
+        </a>
+        <p>Distributeurs automatiques de produits asiatiques, ouverts 24h/24 et 7j/7.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#concept">Le concept</a></li>
+          <li><a href="#produits">Nos produits</a></li>
+          <li><a href="#fonctionnement">Comment ça marche</a></li>
+          <li><a href="franchise.html">Devenir franchisé</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="footer-contact">
+          <li>📧 <a href="mailto:contact@sukozen.fr">contact@sukozen.fr</a></li>
+          <li>📞 <a href="tel:0769646485">07 69 64 64 85</a></li>
+          <li>📍 France — réseau en expansion</li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> SUKOZEN — Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <!-- ===== SCROLL TO TOP ===== -->
+  <button class="scroll-top" id="scrollTop" aria-label="Retour en haut">↑</button>
+
+  <script src="emailjs-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

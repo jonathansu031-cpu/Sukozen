@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Où nous trouver — SUKOZEN | Nos distributeurs automatiques asiatiques</title>
+  <meta name="description" content="Trouvez le distributeur automatique SUKOZEN le plus proche de chez vous : adresses, horaires et itinéraires de nos boutiques automatisées de produits asiatiques ouvertes 24h/24." />
+  <meta name="keywords" content="distributeur asiatique près de chez moi, où trouver SUKOZEN, adresse distributeur automatique, boutique asiatique 24h/24" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#4E9B2E" />
+  <meta name="author" content="SUKOZEN" />
+  <link rel="canonical" href="https://sukozen.fr/localisation.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:site_name" content="SUKOZEN" />
+  <meta property="og:url" content="https://sukozen.fr/localisation.html" />
+  <meta property="og:title" content="Où nous trouver — SUKOZEN" />
+  <meta property="og:description" content="Adresses, horaires et itinéraires de nos distributeurs automatiques de produits asiatiques." />
+  <meta property="og:image" content="https://sukozen.fr/Image/machine.webp" />
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito+Sans:wght@400;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <style>
+    /* ===== Localisation ===== */
+    .loc-layout { display: grid; grid-template-columns: 1fr 1.2fr; gap: 32px; align-items: start; }
+    .loc-list { display: flex; flex-direction: column; gap: 18px; }
+    .loc-card {
+      background: #fff; border: 1px solid rgba(0,0,0,.08); border-radius: var(--radius);
+      padding: 22px 24px; box-shadow: var(--shadow-sm); transition: box-shadow var(--transition), transform var(--transition), border-color var(--transition);
+    }
+    .loc-card:hover { box-shadow: var(--shadow-hover); transform: translateY(-3px); border-color: var(--orange); }
+    .loc-card h3 { font-size: 1.25rem; display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+    .loc-card .loc-status {
+      display: inline-block; font-size: .76rem; font-weight: 800; color: var(--green);
+      background: var(--green-light); padding: 3px 10px; border-radius: 999px; margin-bottom: 10px;
+    }
+    .loc-card address { font-style: normal; color: var(--ink-soft); line-height: 1.6; margin-bottom: 14px; }
+    .loc-card .loc-meta { display: flex; flex-wrap: wrap; gap: 8px 18px; color: var(--ink-soft); font-size: .9rem; margin-bottom: 16px; }
+    .loc-card .loc-meta strong { color: var(--ink); }
+    .loc-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+    .loc-actions .btn { padding: 10px 18px; font-size: .92rem; }
+
+    .loc-map { position: sticky; top: 90px; }
+    .loc-map iframe {
+      width: 100%; height: 560px; border: 0; border-radius: var(--radius-lg);
+      box-shadow: var(--shadow); display: block;
+    }
+
+    .loc-suggest {
+      margin-top: 14px; background: var(--cream-dark); border-radius: var(--radius);
+      padding: 20px 24px; border: 1px dashed rgba(0,0,0,.15);
+    }
+    .loc-suggest h3 { font-size: 1.1rem; margin-bottom: 6px; }
+    .loc-suggest p { color: var(--ink-soft); font-size: .95rem; margin-bottom: 12px; }
+
+    @media (max-width: 900px) {
+      .loc-layout { grid-template-columns: 1fr; }
+      .loc-map { position: static; order: -1; }
+      .loc-map iframe { height: 360px; }
+    }
+  </style>
+</head>
+<body>
+  <a href="#contenu" class="skip-link">Aller au contenu principal</a>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="index.html#accueil" class="logo">
+        <span class="logo-suko">SUKO</span><span class="logo-zen">ZEN</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="index.html#concept">Le concept</a>
+        <a href="index.html#produits">Nos produits</a>
+        <a href="localisation.html" class="active">Où nous trouver</a>
+        <a href="franchise.html">Devenir franchisé</a>
+        <a href="index.html#contact" class="nav-cta">Nous contacter</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO SIMPLE ===== -->
+  <section class="hero hero-simple">
+    <div class="container hero-simple-inner">
+      <span class="badge">📍 Nos emplacements</span>
+      <h1>Où nous trouver</h1>
+      <p class="lead" style="max-width:620px;margin:14px auto 0;">
+        Repérez le distributeur automatique SUKOZEN le plus proche. Adresses, horaires
+        et itinéraires — vos produits asiatiques préférés, disponibles 24h/24.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== CONTENU ===== -->
+  <section class="section" id="contenu">
+    <div class="container">
+      <div class="loc-layout">
+
+        <!-- Liste des emplacements -->
+        <div class="loc-list">
+
+          <article class="loc-card">
+            <span class="loc-status">● Ouvert 24h/24</span>
+            <h3>📍 SUKOZEN Ramonville-Saint-Agne</h3>
+            <address>1 avenue Tolosane<br>31520 Ramonville-Saint-Agne</address>
+            <div class="loc-meta">
+              <span><strong>Horaires :</strong> 24h/24 · 7j/7</span>
+              <span><strong>Paiement :</strong> CB &amp; sans contact</span>
+            </div>
+            <div class="loc-actions">
+              <a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&destination=1+Avenue+Tolosane+31520+Ramonville-Saint-Agne" target="_blank" rel="noopener noreferrer">🧭 Itinéraire</a>
+              <a class="btn btn-ghost" href="index.html#contact">Nous écrire</a>
+            </div>
+          </article>
+
+          <!-- Bloc "suggérer un emplacement" -->
+          <div class="loc-suggest">
+            <h3>🔜 Bientôt près de chez vous</h3>
+            <p>Notre réseau s'agrandit chaque mois. Un endroit où vous rêveriez de trouver un distributeur SUKOZEN&nbsp;? Dites-le-nous&nbsp;!</p>
+            <a class="btn btn-primary" href="index.html#contact">Suggérer un emplacement</a>
+          </div>
+
+        </div>
+
+        <!-- Carte -->
+        <div class="loc-map">
+          <iframe
+            title="Carte des distributeurs SUKOZEN"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=1.4570%2C43.5405%2C1.4810%2C43.5645&layer=mapnik&marker=43.5525487%2C1.4690429"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+          <p style="text-align:center;margin-top:10px;font-size:.88rem;">
+            <a href="https://www.google.com/maps/search/?api=1&query=1+Avenue+Tolosane+31520+Ramonville-Saint-Agne" target="_blank" rel="noopener noreferrer" style="color:var(--green-dark);font-weight:700;">Ouvrir dans Google Maps ↗</a>
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Pas encore de distributeur près de chez vous&nbsp;?</span>
+        <h2>Et si c'était vous qui l'installiez&nbsp;?</h2>
+        <p>Rejoignez le réseau SUKOZEN en tant que franchisé et apportez l'épicerie asiatique automatisée dans votre ville.</p>
+      </div>
+      <div style="text-align:center;">
+        <a href="franchise.html" class="btn btn-primary btn-lg">Devenir franchisé</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="index.html#accueil" class="logo" aria-label="SUKOZEN — Accueil">
+          <span class="logo-suko">SUKO</span><span class="logo-zen">ZEN</span>
+        </a>
+        <p>Distributeurs automatiques de produits asiatiques, ouverts 24h/24 et 7j/7.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html#concept">Le concept</a></li>
+          <li><a href="index.html#produits">Nos produits</a></li>
+          <li><a href="localisation.html">Où nous trouver</a></li>
+          <li><a href="franchise.html">Devenir franchisé</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="footer-contact">
+          <li>📧 <a href="mailto:contact@sukozen.fr">contact@sukozen.fr</a></li>
+          <li>📞 <a href="tel:0769646485">07 69 64 64 85</a></li>
+          <li>📍 France — réseau en expansion</li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> SUKOZEN — Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
